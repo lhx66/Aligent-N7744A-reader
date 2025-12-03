@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(C:\\Users\\lhx\\AppData\\Local\\Programs\\Python\\Python38\\python.exe:*)",
+      "Bash(C:UserslhxAppDataLocalProgramsPythonPython38python.exe -c \"import pyvisa; print(''PyVISA path:'', pyvisa.__file__)\")",
+      "Bash(nul)",
+      "Bash(echo:*)",
+      "Bash(cmd:*)",
+      "Bash(pyinstaller:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(where:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
